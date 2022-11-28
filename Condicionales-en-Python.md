@@ -17,7 +17,7 @@ Esta condicional es muy parecida a la mencionada anteriormente, pero con la dife
     if 2 > 1:
         print("Si")
     else:
-        pront("No")
+        print("No")
 
 En un diagrama de flujo se peude reprensentar de la siguiente manera:
 
