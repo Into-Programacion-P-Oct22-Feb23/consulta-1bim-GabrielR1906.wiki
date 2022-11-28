@@ -23,4 +23,18 @@ En un diagrama de flujo se peude reprensentar de la siguiente manera:
 
 ![image](https://user-images.githubusercontent.com/115769618/204203709-9c6b9313-6d14-458e-80df-0aac5b3891ff.png)
 
+## if...elif...else...
+Esta condicional se empelea cuando se busca encadenar varias condiciones, de tal manera en la que lo primero que se hará dentro de la condicional será evaluar si es que se cumple la primera condición, y si se cumple entonces se ejecutará lo que esté dentro del **if**. Si no se cumple la primera condición, entonces se pasará directamente a evaluar la segunda, y en caso de que esta sí se cumpla, entonces se ejecutará lo que esté dentro del **elif**. Y en caso de que no se cumpla ninguna de estas 2 condiciones, se pasará entonces al **else**, ejecutando lo que se encuentre adentro.
+Se pueden crear tantos **elif** como sea necesario, y el **else** es opcional y se ejecturá cuando no se cumplan las condiciones anteriores. Por ejemplo:
 
+    edad = 18
+    if edad >= 18 :
+       print("Usted es mayor de edad")
+    elif edad < 0 :
+       print("No puede ser que usted aún no haya nacido")
+    else :
+       print("Usted es menor de edad aún")
+
+En un diagrama de flujo se peude reprensentar de la siguiente manera:
+
+![image](https://user-images.githubusercontent.com/115769618/204381494-47aff03f-f02a-4f08-9418-f435c84b39f6.png)
