@@ -19,4 +19,4 @@ print("¿Cuánto mides?")
 estatura = float(input())
 
 
-En el caso de que se ingrese texto dentro de la función **int(imput())** o float(input())** se producirá un error. Si se ingresan número decimales dentro de la función **int(input())** se producirá un error, peros i se ingresan numeros enteros dentro de la función **float(input())** no habrá ningún error, pero el número se mostrará con decimales. Y en caso de que ingresemos números dentro de la función **input()** se las guardará como datos de tipo cadena y en caso de que se llegue a realizar una operación con dichos datos aparecerá un error.
+En el caso de que se ingrese texto dentro de la función **int(imput())** o **float(input())** se producirá un error. Si se ingresan número decimales dentro de la función **int(input())** se producirá un error, peros i se ingresan numeros enteros dentro de la función **float(input())** no habrá ningún error, pero el número se mostrará con decimales. Y en caso de que ingresemos números dentro de la función **input()** se las guardará como datos de tipo cadena y en caso de que se llegue a realizar una operación con dichos datos aparecerá un error.
